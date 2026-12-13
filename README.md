@@ -79,6 +79,24 @@ Caption per 3 Reel Gennaio 2025
 - Reel 06 (27/01): Automatizzare non e togliere l uomo
 - 5 Hashtag set rotazione (A/B/C/D/E)
 
+### 12. DM_SCRIPTS.md — Script DM pronti da copiare
+- 5 aperture per target (commercialisti, CEO e-commerce, Operations, founder SaaS, marketing)
+- Follow-up a 48h, domande di qualificazione, chiusura call
+- Risposte pronte alle obiezioni (prezzo, tempo, "ci penso", "uso già ChatGPT")
+
+### 13. STORIES_HIGHLIGHTS_PACK.md — Stories e Highlights già scritte
+- Testi completi per le 3 Highlights: Casi Studio / Cosa Automatizzo / FAQ-Contatti
+- Sequenza Stories settimanale Lun-Ven (behind the scenes, tip, poll, client win, Q&A+CTA)
+- Script di registrazione Reel 04/05/06 con hook e chiusura
+
+### 14. AUDIT_CALL_SCRIPT.md + PROPOSAL_TEMPLATE.md — Chiusura vendite
+- Script minuto-per-minuto della call audit da 15 min (setting, 5 domande, diagnosi, chiusura)
+- Template proposta commerciale: problema, soluzione, scope, prezzo €1.500-3.000 (50% anticipato), validità 14 giorni
+
+### 15. CLIENT_ONBOARDING_CHECKLIST.md + booking-confirmed.html — Post-vendita
+- Checklist post-firma: anticipo verificato, kickoff entro 48h, primo output entro 7 giorni, consegna 2-3 settimane
+- Pagina "Audit prenotato" da impostare come thank-you page in Calendly
+
 ---
 
 ## Asset esistenti (gia pronti in ../outputs/Andrea_AI_Instagram/)
