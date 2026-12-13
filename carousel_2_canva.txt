@@ -1,0 +1,8 @@
+Slide	Type	Headline	Body	Visual
+1	cover	5 segnali che il tuo processo e pronto per lutomazione	E probabilmente lo stai gia facendo a mano	Checklist icon + 5 segnali
+2	content	1. Si ripete uguale ogni settimana/giorno	Ogni lunedi estraggo i dati da X, li metto in Excel, mando email	#1 icon + example
+3	content	2. Coinvolge copia-incolla tra tool diversi	CRM -> Excel -> Email -> ERP -> Fogli Google	#2 icon + example
+4	content	3. Ha regole chiare (anche se non scritte)	Se cliente > 10k -> flagga per approvazione direttore	#3 icon + example
+5	content	4. Gli errori costano tempo o clienti	Dati sbagliati -> fattura errata -> reclamo -> rielaborazione	#4 icon + example
+6	content	5. Qualcuno dice questo si potrebbe automatizzare ma non si fa mai	Il segnale piu forte: il team lo sa, manca solo chi lo costruisce	#5 icon + example
+7	cta	Fai il test: quanti ne spunti? 3 o piu = il processo e maturo per lutomazione	Commenta AI per audit gratuito 15 min. O prenota: [Calendly link]	Score visual: 3/5 = pronto

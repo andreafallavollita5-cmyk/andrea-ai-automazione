@@ -1,0 +1,9 @@
+Slide	Type	Headline	Body	Visual
+1	cover	Case Study: Lead Reporting	Da foglio Excel condiviso -> Dashboard automatica + report per destinatario	Before/After split
+2	content	Il problema	3 persone, 4h/settimana ciascuna. Dati da 5 fonti (CRM, Ads, Email, Web, Referral). Mapping manuale -> errori -> rielaborazione. Report diversi per: Sales, Marketing, Direction	Problem icons
+3	diagram	La soluzione (Python + Streamlit)	1. Pipeline automatica: estrae -> normalizza -> valida 2. Regole di mapping configurabili (no hardcode) 3. Dashboard live con filtri periodo/team/canale 4. Report Excel automatici per ogni destinatario 5. Invio programmato (email/Slack) - approvazione umana opzionale	Solution diagram
+4	content	Risultati	Da 12h/settimana totali -> 15 min (setup) + 0h ricorrenti. Zero errori di mapping da go-live. 4 report automatici / settimana consegnati puntuali. Team riallocato su analisi, non data entry	Metrics boxes
+5	content	Stack tecnologico	Python (pandas, openpyxl), Streamlit, SMTP/Slack API, GitHub Actions (scheduling)	Tech stack icons
+6	content	Vincoli rispettati	Dati sensibili mai usciti dallmbiente. Approvazione umana su invii esterni. Regole modificabili da non-tecnici (config YAML)	Constraint callout
+7	authority	Lo stesso schema si adatta a	Reporting commerciale / consolidamento dati / distribuzione periodica. Qualsiasi processo con: fonti multiple + regole + destinatari diversi	Your photo + text
+8	cta	Hai un reporting simile da automatizzare?	Commenta AI -> audit gratuito 15 min. Prenota: [Calendly link]. Codice sorgente demo: github.com/andreafallavollita5-cmyk/agente-lead	QR + Commenta AI

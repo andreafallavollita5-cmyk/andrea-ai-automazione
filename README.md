@@ -19,37 +19,52 @@ Template completo Notion - Duplica in nuovo workspace Notion
 - Landing page structure per bio link
 - Quick-start checklist prioritaria
 
-### 2. landing-page.html (12.2 KB)
-Pagina bio link Andrea AI (no cognome) - Deploy su:
-- GitHub Pages (repository andrea-ai-automazione)
-- Carrd.co (gratuito)
-- Notion public page
+### 2. landing-page.html / index.html (12.2 KB) - LIVE SU GITHUB PAGES
+Pagina bio link Andrea AI (no cognome) - Deploy confermato:
+- **URL live: https://andreafallavollita5-cmyk.github.io/andrea-ai-automazione/**
+- GitHub Pages enabled su repository andrea-ai-automazione (master branch, / root)
 - Include: Hero, 3 servizi, Case study Lead Agentic Platform, Process 4-step, Contatti, Footer
+- Calendly placeholder: https://calendly.com/andrea-ai-automazione/audit-15min
 
-### 3. carousel-1-chatbot-vs-agente.md (1.7 KB)
+### 3. carousel_generator.py - FUNZIONANTE
+Genera file TSV pronti per copy-paste in Canva:
+- Esegui: py -3 carousel_generator.py
+- Output: carousel_1_canva.txt, carousel_2_canva.txt, carousel_3_canva.txt
+- Colonne: Slide, Type, Headline, Body, Visual
+
+### 4. carousel-1-chatbot-vs-agente.md (1.7 KB)
 Carousel 1 (8 slide): Chatbot vs Agente AI: la differenza che fa risparmiare 200h/anno
 - Cover, Chatbot vs Agente, Flusso agente, Esempio reporting, Benefici, Authority, CTA
 
-### 4. carousel-2-5-segnali.md (1.5 KB)
-Carousel 2 (7 slide): 5 segnali che il tuo processo e pronto per l automazione
+### 5. carousel-2-5-segnali.md (1.5 KB)
+Carousel 2 (7 slide): 5 segnali che il tuo processo e pronto per lutomazione
 - Cover, 5 segnali (ripetizione, copia-incolla, regole, errori, team lo sa), CTA con score 3/5
 
-### 5. carousel-3-case-study.md (2.3 KB)
+### 6. carousel-3-case-study.md (2.3 KB)
 Carousel 3 (8 slide): Case Study: Da Excel a Dashboard Live
 - Cover PRIMA/DOPO, Problema (12h/set, 5 fonti), Soluzione Python+Streamlit, Risultati (4 metriche), Stack, Vincoli, Applicabilita, CTA
 
-### 6. CANVA_DESIGN_GUIDE.md
-Guida design Canva (colori, font, layout per tutti e 3 i carousel)
-- Palette: #020617, #F8FAFC, #94A3B8, #00F5FF, #082F49, #1E293B
+### 7. CANVA_DESIGN_GUIDE.md - COMPLETATO
+Guida design Canva completa (colori, font, layout per tutti e 3 i carousel)
+- Palette: #020617, #F8FAFC, #94A3B8, #00F5FF
 - Font: Inter (ExtraBold/Bold/Medium/Regular)
 - Layout slide-by-slide per export PNG 1080x1080
+- Note specifiche per ogni carousel
 
-### 7. dm_tracking_weekly.csv (0.6 KB)
+### 8. dm_tracking_weekly.csv (0.6 KB) - PULITO
 Tracking outbound DM - 15 DM/giorno, 75/settimana
 - 7 search strings rotanti (commercialista, CEO e-commerce, operations, SaaS, marketing, studio, e-commerce manager)
 - Colonne: Data, Target, Search String, DM Sent, Replied, Call Booked, Notes
+- Template pulito senza dati di test
 
-### 8. QUICKSTART_CHECKLIST.md (4.4 KB)
+### 9. dm_tracker.py - FUNZIONANTE
+Tool Python per gestione tracking DM:
+- py -3 dm_tracker.py status - riepilogo settimana
+- py -3 dm_tracker.py next - prossimo search string
+- py -3 dm_tracker.py log --sent 15 --target Nome --search stringa --notes ...
+- py -3 dm_tracker.py export-notion - esporta CSV per import Notion
+
+### 10. QUICKSTART_CHECKLIST.md (4.4 KB)
 Checklist operativa giorno per giorno
 - Oggi: Calendly, Landing page, Bio Instagram, 3 Highlights, Notion setup, Primi 15 DM
 - Questa settimana: 3 Carousel Canva, 1 Reel nuovo, Story Q&A
@@ -57,7 +72,7 @@ Checklist operativa giorno per giorno
 - Venerdi: Funnel Tracker, Review metriche 7gg
 - Mese 1 KPI: 300 DM, 50+ conv, 15+ call, 8+ proposte, 3-5 deal
 
-### 9. reel_captions_january.md (3.3 KB)
+### 11. reel_captions_january.md (3.3 KB)
 Caption per 3 Reel Gennaio 2025
 - Reel 04 (13/01): Ho automatizzato reporting e-commerce: 6h -> 15min
 - Reel 05 (20/01): Clip Errore: tool prima del processo
@@ -66,7 +81,7 @@ Caption per 3 Reel Gennaio 2025
 
 ---
 
-## Asset esistenti (già pronti in ../outputs/Andrea_AI_Instagram/)
+## Asset esistenti (gia pronti in ../outputs/Andrea_AI_Instagram/)
 - reel_01_automazione.mp4 + cover_01.png - PUBBLICATO 13/12
 - reel_02_chatbot_o_agente.mp4 + cover_02.png - PROGRAMMATO 16/12 18:30
 - reel_03_soluzioni_concrete.mp4 + cover_03.png - PROGRAMMATO 19/12 11:00
@@ -76,13 +91,18 @@ Caption per 3 Reel Gennaio 2025
 
 ## Prossimi step immediati (FARE OGGI)
 
-1. Calendly -> Crea Audit Automazione 15 min gratis
-2. Landing page -> Deploy landing-page.html su GitHub Pages/Carrd
-3. Bio Instagram -> Aggiorna con link Calendly/landing
-4. Highlights -> Crea 3 (Casi studio, Cosa automatizzo, FAQ/Contatti) usando cover reel
-5. Notion -> Nuovo workspace, importa NOTION_TEMPLATE.md
-6. Outbound -> 15 DM oggi con search titolare commercialista Milano
-7. Canva -> Inizia Carousel 1 (8 slide) per mercoledi
+1. Calendly -> Crea Audit Automazione 15 min gratis -> aggiorna link in landing page se diverso
+2. Bio Instagram -> Aggiorna con link live: https://andreafallavollita5-cmyk.github.io/andrea-ai-automazione/
+3. Highlights -> Crea 3 (Casi studio, Cosa automatizzo, FAQ/Contatti) usando cover reel
+4. Notion -> Nuovo workspace, importa NOTION_TEMPLATE.md
+5. Outbound -> 15 DM oggi con search titolare commercialista Milano (logga con dm_tracker.py)
+6. Canva -> Crea Carousel 1 (8 slide) per mercoledi usando carousel_1_canva.txt + CANVA_DESIGN_GUIDE.md
+
+---
+
+## Verifica deploy landing page
+curl -I https://andreafallavollita5-cmyk.github.io/andrea-ai-automazione/
+# HTTP 200 confermato
 
 ---
 

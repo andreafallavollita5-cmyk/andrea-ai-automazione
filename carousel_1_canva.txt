@@ -1,0 +1,9 @@
+Slide	Type	Headline	Body	Visual
+1	cover	Chatbot vs Agente AI	La differenza che fa risparmiare 200h/anno al tuo team	Split screen: Chat bubble vs Gear/Cog icon
+2	content	Un chatbot risponde	Tu fai una domanda -> lui risponde. Fine.	Text + icon
+3	content	Un agente AI agisce	Legge dati -> Applica regole -> Produce output -> Notifica umano se serve	Text + icon
+4	diagram	Il flusso agente	1. Si connette ai tuoi dati (CRM, Excel, API, email) 2. Esegue le TUE regole operative 3. Genera: report, riepiloghi, controlli, documenti 4. Umano approva solo i passaggi critici	Diagram: Data -> Rules -> Output -> Human Check
+5	comparison	Esempio concreto - Reporting vendite	PRIMA: 6h/settimana export CSV -> pulizia Excel -> pivot -> email | DOPO: Agente gira ogni lunedi 07:00 -> report pronto in Stack/Email	Before/After comparison
+6	benefits	Cosa cambia per te	-80% tempo manuale | Zero errori da copia-incolla | Controllo umano dove serve davvero	Icons: Clock, Brain, Shield
+7	authority	Non vendo AI. Automizzo il TUO processo	Parto da cosa fai oggi, non dallo strumento di moda.	Text + your photo/icon
+8	cta	Vuoi vedere se il tuo processo si puo automatizzare?	Commenta AI -> ti scrivo in direct for audit gratuito 15 min. O prenota qui: [Calendly link]	QR Calendly + Commenta AI
